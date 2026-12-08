@@ -1,0 +1,13 @@
+# 忽略虚拟环境
+.venv/
+
+# 忽略 Python 缓存
+__pycache__/
+*.py[cod]
+
+# 忽略测试生成的临时数据和报告
+temp/
+report/
+logs/
+screenshots/
+.idea/
