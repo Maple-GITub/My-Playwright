@@ -38,7 +38,7 @@
 ```
 
 ## 📸 测试报告展示
-<img width="1280" height="800" alt="allure report" src="https://github.com/user-attachments/assets/6ad5985d-7bb3-44bb-95d7-e60c8c546bef" />
+<img width="1280" height="800" alt="allure report" src="https://github.com/user-attachments/assets/e7843f3c-2d3e-4289-a0d3-1a7d811afbcf" />
 
 ## 🚀 快速开始
 
