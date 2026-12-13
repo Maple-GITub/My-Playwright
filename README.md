@@ -1,4 +1,3 @@
-<img width="1280" height="800" alt="image" src="https://github.com/user-attachments/assets/8c070925-209d-4b23-bb86-852dd01d665f" /># Web UI & API 自动化测试框架 (Pytest + Playwright)
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue.svg)
 ![Pytest](https://img.shields.io/badge/Pytest-8.x-brightgreen.svg)
