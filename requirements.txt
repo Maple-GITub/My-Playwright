@@ -4,3 +4,5 @@ pytest-playwright>=0.4.0
 pytest-html>=4.1.0
 PyYAML>=6.0
 allure-pytest>=2.13.0
+requests>=2.31.0
+python-can>=4.3.1

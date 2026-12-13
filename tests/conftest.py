@@ -40,6 +40,7 @@ A: pytest-playwright 插件已经提供了 browser、context、page 等 fixture�
 
 import pytest
 from playwright.sync_api import sync_playwright
+from pages.bing_page import Bingpage
 
 @pytest.fixture(scope="session")
 def browser():
@@ -57,3 +58,8 @@ def page(browser):
     page = context.new_page()
     yield page
     context.close()
+
+@pytest.fixture(scope="function")
+def bing_page(page):
+    bing = Bingpage(page)
+    return bing
