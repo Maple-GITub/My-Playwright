@@ -1,3 +1,4 @@
+# Web UI & API 自动化测试框架 (Pytest + Playwright)
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue.svg)
 ![Pytest](https://img.shields.io/badge/Pytest-8.x-brightgreen.svg)
@@ -13,6 +14,7 @@
 *   **测试框架**: Pytest
 *   **UI 自动化**: Playwright (自带自动等待机制，稳定性极高)
 *   **接口自动化**: Requests
+*   **车载通信**: python-can (虚拟总线仿真)
 *   **数据驱动**: PyYAML
 *   **测试报告**: Allure
 *   **设计模式**: POM (Page Object Model)
