@@ -1,4 +1,4 @@
-# Web UI & API 自动化测试框架 (Pytest + Playwright)
+<img width="1280" height="800" alt="image" src="https://github.com/user-attachments/assets/8c070925-209d-4b23-bb86-852dd01d665f" /># Web UI & API 自动化测试框架 (Pytest + Playwright)
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue.svg)
 ![Pytest](https://img.shields.io/badge/Pytest-8.x-brightgreen.svg)
@@ -31,7 +31,8 @@
 │   ├── conftest.py         # Pytest 全局夹具配置（浏览器启动、页面初始化、失败截图）
 │   ├── test_api_demo.py    # 接口自动化测试用例 (GET请求)
 │   ├── test_api_post.py    # 接口自动化测试用例 (POST请求)
-│   └── test_bing_pom.py    # UI 自动化测试用例 (结合YAML数据驱动)
+│   ├── test_bing_pom.py    # UI 自动化测试用例 (结合YAML数据驱动)
+│   └── test_can_bus.py     # 车载CAN总线虚拟仿真测试用例
 ├── pytest.ini              # Pytest 全局配置文件
 ├── requirements.txt        # 项目依赖清单
 └── README.md               # 项目说明文档
