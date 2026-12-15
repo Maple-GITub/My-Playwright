@@ -7,8 +7,8 @@
 
 ## 📖 项目简介
 本项目是一个基于 Python + Pytest + Playwright + Requests 的个人自动化测试练习项目，用于熟悉 UI 自动化、接口测试与 CAN 虚拟总线仿真的基本流程。
+
 项目参照 POM 模式拆分页面类与测试脚本，使用 `conftest.py` 管理浏览器 Fixture，结合 PyYAML 与 `@pytest.mark.parametrize` 做参数化数据驱动，并集成 Allure 生成测试报告。代码已开源，便于回顾与继续补充练习。
-框架采用经典的 **POM (Page Object Model)** 设计模式，将页面元素定位与测试业务逻辑分离。结合 YAML 实现数据驱动测试（DDT），并集成 Allure 生成可视化的测试报告，旨在提供一套高复用、易维护、可持续集成的自动化测试解决方案。
 
 ## 🛠️ 技术栈
 *   **编程语言**: Python 3.x
